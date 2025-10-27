@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "description": "A backend service for school management",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node --loader ts-node/esm --experimental-specifier-resolution=node src/index.ts"
   },
   "keywords": [],
   "author": "",
@@ -12,10 +13,11 @@
   "devDependencies": {
     "@types/express": "^5.0.4",
     "@types/node": "^24.9.1",
-    "ts-node-dev": "^2.0.0",
+    "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
   "dependencies": {
+    "dotenv": "^17.2.3",
     "express": "^5.1.0"
   }
 }
